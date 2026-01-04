@@ -24,7 +24,7 @@ General workflow that works at least for me
   `BenchmarkDotNet.Artifacts`)
   ```cmd
   cd C:\Sources\BenchmarkDotNet.ResultDiff\src\BenchmarkDotNet.ResultDiff
-  dotnet Program.cs ..\jint\Jint.Benchmark\BenchmarkDotNet.Artifacts_dev ..\jint\Jint.Benchmark\BenchmarkDotNet.Artifacts_my_feature
+  dotnet BenchmarkDotNet.ResultDiff.cs ..\jint\Jint.Benchmark\BenchmarkDotNet.Artifacts_dev ..\jint\Jint.Benchmark\BenchmarkDotNet.Artifacts_my_feature
   ```
 
 ## BenchmarkDotNet input
