@@ -23,7 +23,7 @@ General workflow that works at least for me
 * Run this tool and paths as parameters (`BenchmarkDotNet.Artifacts_original`
   `BenchmarkDotNet.Artifacts`)
   ```cmd
-  cd C:\Sources\BenchmarkDotNet.ResultDiff\src\BenchmarkDotNet.ResultDiff
+  cd C:\Sources\BenchmarkDotNet.ResultDiff
   dotnet BenchmarkDotNet.ResultDiff.cs ..\jint\Jint.Benchmark\BenchmarkDotNet.Artifacts_dev ..\jint\Jint.Benchmark\BenchmarkDotNet.Artifacts_my_feature
   ```
 
