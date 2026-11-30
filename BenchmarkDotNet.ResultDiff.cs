@@ -263,7 +263,7 @@ IEnumerable<Cell[]> FormatTable(IEnumerable<(TextRow Old, TextRow New)> pairedRo
 return 0;
 
 static (string Value, string Unit) SplitResult(string result) =>
-    result.LastIndexOf(' ') is var idx and >= 0
+    result.LastIndexOf(' ', StringComparison.OrdinalIgnoreCase) is var idx and >= 0
         ? (result[..idx], result[(idx + 1)..])
         : (result, "");
 
